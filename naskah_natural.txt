@@ -1,0 +1,225 @@
+=========================================================================
+NASKAH SUARA COWOK (73 KARYAWAN) — VERSI FONETIK NATURAL UNTUK EDGE TTS
+Voice: id-ID-ArdiNeural | Rate: -6% | Pitch: -3Hz
+Format intro tanpa koma setelah nama, serta pelafalan PPIC (Pi-Pi-Ay-Si)
+dan SPC (Es-Pi-Si) sudah disesuaikan.
+=========================================================================
+
+[01] Nunu Nugraha (Produksi)
+Harapan dari Nunu Nugraha dari seksyen Produksi. Harapannya Pe-Te Bolts Indonesia makin berkembang, makin sukses, dan selalu peduli terhadap karyawan.
+
+[02] Sulistiyo (Produksi)
+Harapan dari Sulistiyo dari seksyen Produksi. Pertama, saya ingin beribadah ke Mekkah. Kedua, saya ingin menjadi rekan kerja yang bisa bermanfaat untuk semuanya. Ketiga, Be-Zet-I semakin maju, berkembang, dan mendapatkan laba yang besar agar bisa menyejahterakan karyawan-karyawannya.
+
+[03] Muzamil (PPIC)
+Harapan dari Muzamil dari seksyen Pi-Pi-Ay-Si. Tambah berkah dan menjadi pribadi yang lebih baik. Untuk Be-Zet-I tercinta, sehat dan semangat kerjanya karyawan Be-Zet-I supaya menjadi perusahaan kold forjing nomor satu di Indonesia, dan karyawan tambah sejahtera.
+
+[04] Agung Rahmadi (Produksi)
+Harapan dari Agung Rahmadi dari seksyen Produksi. Semoga ke depannya Pe-Te Bolts Indonesia makin kuat, makin solid, saling bersinergi antar lini, dan lebih banyak lagi mendapat projek baru. Amin. Kuat kita bersinar.
+
+[05] Aldi Awaludin (Produksi)
+Harapan dari Aldi Awaludin dari seksyen Produksi. Harapan untuk tahun 2027, semoga komunikasi antar tim makin solid, ide-ide kreatif terus bermunculan, dan kesejahteraan seluruh karyawan semakin meningkat. Sehat-sehat badanku.
+
+[06] Luthfi Mubarok (QC)
+Harapan dari Luthfi Mubarok dari seksyen Kyu-Si. Dengan bergabungnya saya ke Pe-Te Bolts, semoga bisa membantu dalam segala aspek, tidak membebani, dan tidak memberatkan pihak mana pun. Untuk tim, semoga selalu menjaga kehangatan dan komunikasi. Dan untuk Pe-Te Bolts, semoga bisa berkembang lebih baik lagi, kekeluargaan makin solid, menjadi yang terbaik di bidangnya, dan tetap jaya. Amin.
+
+[07] Sukirno (HRGA-ACC)
+Harapan dari Sukirno dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga saya selalu diberikan kesehatan dan tercapai target pekerjaan. Untuk tim, selalu jaga kekompakan yang baik, dan Pe-Te Bolts semakin sukses dan jaya di udara.
+
+[08] Dimas Dwi Hariyanto (Produksi)
+Harapan dari Dimas Dwi Hariyanto dari seksyen Produksi. Menjadi lebih sukses. Yos!
+
+[09] Moch Yogi Permana Mufti (QC)
+Harapan dari Moch Yogi Permana Mufti dari seksyen Kyu-Si. Semoga di tahun depan, perusahaan kita semakin berkembang, target tercapai, kesejahteraan karyawan meningkat, dan kita semua semakin kompak, sehat, dan semangat bekerja.
+
+[10] Abdul Kohar Wahid (Produksi)
+Harapan dari Abdul Kohar Wahid dari seksyen Produksi. Semoga di tahun 2027 bisa memberikan kinerja terbaik untuk Pe-Te Bolts Indonesia, dan profit perusahaan semakin meningkat.
+
+[11] Herman (PPIC)
+Harapan dari Herman dari seksyen Pi-Pi-Ay-Si. Semoga sehat, dan untuk perusahaan semoga semakin berkembang serta sukses.
+
+[12] Febrian Naufal Irfansyah (PPIC)
+Harapan dari Febrian Naufal Irfansyah dari seksyen Pi-Pi-Ay-Si. Semoga saya semakin sejahtera, mendapat pengalaman untuk bisa saya refleksi kepada diri saya, bahagia, mungkin bisa menyelesaikan wislis lagi. Salam.
+
+[13] Jafar Fahrudin (HRGA-ACC)
+Harapan dari Jafar Fahrudin dari seksyen Ha-Er-Ge-A dan Ekaunting. Selalu sukses.
+
+[14] Gito Setiawan (SPC)
+Harapan dari Gito Setiawan dari seksyen Es-Pi-Si. Pe-Te Bolts Indonesia mendapatkan projek baru dari kastemer, dan projek baru yang sudah didapatkan bisa berjalan sesuai rencana tanpa ada En-Ge di kastemer, sehingga profit perusahaan bertambah, kemudian karyawan menjadi lebih sejahtera.
+
+[15] Gama Apriandi Gunawan (HRGA-ACC)
+Harapan dari Gama Apriandi Gunawan dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga tahun 2027 kita semua bisa memberikan efort serta etos kerja yang lebih baik lagi, sesuai dengan motto dari Tsukamoto Saco. Beter Den Yesterdei.
+
+[16] Franky (Produksi)
+Harapan dari Franky dari seksyen Produksi. Semoga lebih berkembang lagi untuk Pe-Te Bolts Indonesia.
+
+[17] Sumardi (MTC)
+Harapan dari Sumardi dari seksyen Maintenens. Semoga tahun 2027 membawa peluang baru, kerja sama yang solid, kesuksesan yang lebih besar, dan kebahagiaan serta rezeki yang melimpah bagi Pe-Te Bolts dan kita semua.
+
+[18] Nugraha (QC)
+Harapan dari Nugraha dari seksyen Kyu-Si. Sehat dan segala sesuatunya cepat tercapai.
+
+[19] Darno (Produksi)
+Harapan dari Darno dari seksyen Produksi. Semoga tahun depan saya dan tim produksi pada sehat jasmani dan rohani, tidak ada yang Es-Ka-De, semakin kompak, tidak ada En-Ge terkirim ke kastemer, dan tetap bersemangat dalam bekerja. Untuk Pe-Te Bolts Indonesia, semoga di tahun depan semakin berkembang, semakin maju, semakin di depan sebagai perusahaan kold forjing nomor satu di Indonesia, dan bisa menyejahterakan karyawannya.
+
+[20] Maralih (HRGA-ACC)
+Harapan dari Maralih dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga Pe-Te Bolts Indonesia makmur dan sejahtera.
+
+[21] Wahib Muhibi Nur (HRGA-ACC)
+Harapan dari Wahib Muhibi Nur dari seksyen Ha-Er-Ge-A dan Ekaunting. Ganbate kudasai!
+
+[22] R. Kinosita (HRGA-ACC)
+Harapan dari R. Kinosita dari seksyen Ha-Er-Ge-A dan Ekaunting. Harapan saya untuk Pe-Te Bolts Indonesia di tahun 2027 adalah semoga perusahaan semakin maju, berkembang, dan sukses dalam mencapai target. Semoga kesejahteraan karyawan semakin baik, budaya Ka-Tiga semakin kuat, kepedulian terhadap lingkungan terus meningkat, serta tercipta lingkungan kerja yang aman, nyaman, dan harmonis. Semoga seluruh karyawan dapat terus bersinergi dan memberikan kontribusi terbaik demi kemajuan perusahaan.
+
+[23] Tri Nugroho (PPIC)
+Harapan dari Tri Nugroho dari seksyen Pi-Pi-Ay-Si. Semoga di tahun 2027 bisa lebih bermanfaat bagi orang-orang di sekitar. Semoga tim Pi-Pi-Ay-Si dan seksyen lainnya semakin guyub, rukun, dan penuh keharmonisan. Semoga keluarga karyawan dan karyawati Be-Zet-I penuh dengan keberkahan, selalu dilindungi Allah Subhanahu wa Ta'ala dalam setiap kegiatan. Semoga pekerjaan yang dilakukan bernilai ibadah. Semoga kita semua bisa menjaga perusahaan Be-Zet-I agar terus menjadi tempat untuk beribadah dan tempat yang selalu bisa menghidupi banyak orang. Amin. Mari kita bersama-sama menjaga Be-Zet-I agar selalu berkembang, dan terus bisa menjadi tempat beribadah dan bekerja sampai anak cucu.
+
+[24] Ipul Saepul (PPIC)
+Harapan dari Ipul Saepul dari seksyen Pi-Pi-Ay-Si. Bisa berangkat umroh, Pe-Te Bolts bisa lebih maju perusahaannya, karyawannya lebih sejahtera, dan semua keluarganya lebih kompak dan lebih solid.
+
+[25] Ari Wisnu W (Produksi)
+Harapan dari Ari Wisnu W dari seksyen Produksi. Semoga Pe-Te Bolts Indonesia mendapatkan proyek-proyek baru yang berkelanjutan, dan meningkatkan profitabilitas perusahaan secara signifikan. Saya berharap peningkatan bisnis dan profit perusahaan dapat berjalan seiring dengan peningkatan kesejahteraan karyawan. Amin.
+
+[26] Farhan Andika Permana (PPIC)
+Harapan dari Farhan Andika Permana dari seksyen Pi-Pi-Ay-Si. Semoga kalau sudah lulus bisa gabung di Pe-Te Bolts Indonesia sebagai magang, karyawan kontrak, atau bisa menjadi karyawan tetap, dan juga semoga impian bisa ke negara Jepang bisa tercapai walaupun harus menabung dulu. Untuk para member Pe-Te Bolts Indonesia, terima kasih sudah menerima saya sebagai anak Pe-Ka-El dengan baik dan bisa mengajari hal-hal yang belum saya ketahui. Buat Seksyen Pi-Pi-Ay-Si, saya juga mau berterima kasih sudah mengajari banyak hal. Walaupun kerja saya cuma itu, tapi saya bersyukur sudah diterima di sini, dan saya juga belajar bagaimana orang tua kita mencari nafkah untuk keluarga. semua hasil jerih payah dan air keringat itu akan ada hasil terbaik. Dan untuk Pe-Te Bolts Indonesia, semoga bisa berkembang menjadi perusahaan yang besar suatu hari nanti. Kembangkan dan wujudkan mimpi yang Pe-Te Bolts Indonesia inginkan. Terima kasih banyak.
+
+[27] Abdul Ghofur (Produksi)
+Harapan dari Abdul Ghofur dari seksyen Produksi. Tahun baru adalah halaman kosong, bukan buku baru. Penulis yang sama, cerita yang sama sejauh ini. Tetapi Anda yang menentukan tentang apa bab selanjutnya. Jadilah yang terbaik untuk dirimu dan membangun tim yang berkembang untuk tim Pe-Te Bolts Indonesia.
+
+[28] Mohammad Kholifah Tasidjawa (Produksi)
+Harapan dari Mohammad Kholifah Tasidjawa dari seksyen Produksi. Harapan untuk diri sendiri. semoga saya bisa menjadi karyawan yang lebih disiplin, lebih teliti, dan lebih bertanggung jawab. Saya ingin terus belajar, tidak cepat mengeluh, dan bisa menjaga keselamatan diri sendiri dan teman-teman saat bekerja. Semoga tahun ini saya bisa naik level, baik dari segi skil, etitjud, dan rezeki untuk keluarga saya. Harapan untuk tim saya. semoga kita bisa jadi tim yang solid, saling bantu, saling ingatkan kalau ada yang salah, dan tidak saling menjatuhkan. Kalau ada satu teman yang kesulitan, kita bantu. Kalau ada target, kita kejar bareng-bareng. Semoga kita semua sehat, tidak ada kecelakaan kerja, dan pulang ke rumah dengan selamat setiap hari. Harapan untuk pabrik. semoga pabrik ini semakin maju, ordernya semakin banyak, mesinnya aman dan terawat, dan semua karyawan bisa sejahtera. Semoga pabrik kita bisa menjadi tempat kerja yang nyaman, aman, dan bisa membuat kita semua bangga menjadi bagian dari sini.
+
+[29] Khoerul Muhlish (MTC)
+Harapan dari Khoerul Muhlish dari seksyen Maintenens. Nonton mec Mencester Yunaited di Ol Treford bareng istri, terus vidio kol ke Koko dan nyanyi. Karto yu now ning Ngawi medot nang Inggris, ha e ha e yo!
+
+[30] Muhammad Aziz Pratama (Produksi)
+Harapan dari Muhammad Aziz Pratama dari seksyen Produksi. Jadi Si-I-O Pe-Te Bolts dan berangkat ke Jepang.
+
+[31] Muhamad Rizky (PPIC)
+Harapan dari Muhamad Rizky dari seksyen Pi-Pi-Ay-Si. Menghadirkan produk atau layanan yang inovatif, adaptif, dan bermanfaat nyata bagi kastemer.
+
+[32] Fadli Adira Pratama (Produksi)
+Harapan dari Fadli Adira Pratama dari seksyen Produksi. Saya berharap selalu diberikan kelancaran dan hal-hal baik buat kita semuanya.
+
+[33] Dwi Korniawan (MTC)
+Harapan dari Dwi Korniawan dari seksyen Maintenens. Semoga semua selalu bahagia, selalu disehatkan badannya, dimudahkan segalanya, dan Pe-Te Bolts semakin maju dan semakin jaya. Amin.
+
+[34] Hilal Mumtaz Iskandar (MTC)
+Harapan dari Hilal Mumtaz Iskandar dari seksyen Maintenens. Ekspansi dan kemajuan yang pesat untuk Pe-Te Bolts Indonesia.
+
+[35] Muhammad Arfan Luthfi (QC)
+Harapan dari Muhammad Arfan Luthfi dari seksyen Kyu-Si. Harapan saya di tahun 2027 adalah menjadi pribadi yang lebih baik, disiplin, dan bertanggung jawab. Saya berharap dapat memperoleh lebih banyak ilmu serta pengalaman berharga selama menjalani Praktik Kerja Lapangan di Pe-Te Bolts Indonesia. Semoga tim semakin solid, kompak, saling mendukung, dan terus menjaga kerja sama yang baik, serta semoga Pe-Te Bolts Indonesia semakin maju, sukses, dan berkembang menjadi perusahaan yang lebih baik ke depannya.
+
+[36] Novian Mastin (Produksi)
+Harapan dari Novian Mastin dari seksyen Produksi. Semoga saya beserta keluarga diberikan kesehatan jasmani dan rohani, dan juga bagi teman-teman tim Bolts Indonesia sehat-sehat semua, jangan sakit ya, soalnya lemburan lagi banyak.
+
+[37] Aminudin Sani (Produksi)
+Harapan dari Aminudin Sani dari seksyen Produksi. Semoga Be-Zet-I menjadi perusahaan yang makin berkembang lebih baik lagi dan sukses selalu buat ke depannya.
+
+[38] Jenal Arifin (HRGA-ACC)
+Harapan dari Jenal Arifin dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga Pe-Te Bolts Indonesia semakin jaya.
+
+[39] Wildan Agustian (HRGA-ACC)
+Harapan dari Wildan Agustian dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga Pe-Te Bolts Indonesia makin maju, jaya, dan sukses selalu. Amin ya Allah ya Rabbal Alamin.
+
+[40] Tri Setyo Wardhana (HRGA-ACC)
+Harapan dari Tri Setyo Wardhana dari seksyen Ha-Er-Ge-A dan Ekaunting. Keluarga sehat, perusahaan sehat.
+
+[41] Dwi Nuryanto (QC)
+Harapan dari Dwi Nuryanto dari seksyen Kyu-Si. Harapan untuk diri sendiri dan tim adalah sesuai slogan Kualiti yaitu Di Hati. Disiplin, Inisiatif, Anesli, Etitjud, Taimlain, Interes. Harapan untuk perusahaan. tahun 2027 Pe-Te Bolts semakin maju dan berkembang, banyak projek baru yang didapatkan, dan kolaborasi antar tim makin solid sehingga bisa membawa hasil yang lebih baik untuk perusahaan dan pekerjanya. Amin.
+
+[42] Hoerul Saleh (Produksi)
+Harapan dari Hoerul Saleh dari seksyen Produksi. Untuk diri sendiri. sehat walafiat, rezeki berkah barokah, bangun rumah, nambah tanah dan sawah, istri makin salehah. Untuk tim. lebih solid dan menjadi tim yang lebih demokratis agar ruang lingkup kerja menjadi lebih harmonis. Untuk Be-Zet-I. semakin banyak orderan dan produk baru yang menguntungkan untuk laba operasi perusahaan agar peningkatan kesejahteraan karyawan dapat lebih dirasakan.
+
+[43] Yakub Firdaus (HRGA-ACC)
+Harapan dari Yakub Firdaus dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga yang disemogakan tersemogakan.
+
+[44] Muhammad Ali Usman (HRGA-ACC)
+Harapan dari Muhammad Ali Usman dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga Pe-Te Bolts Indonesia di tahun yang akan datang bisa sukses dan lebih baik lagi.
+
+[45] Rasdilah (Produksi)
+Harapan dari Rasdilah dari seksyen Produksi. Jaya, jaya, jaya!
+
+[46] Dede Ariwibowo (Produksi)
+Harapan dari Dede Ariwibowo dari seksyen Produksi. Semoga saya bisa lebih mendedikasikan dan memberikan kontribusi terbaik untuk perusahaan, dan semoga ke depannya saya bisa tetap mengembangkan skil saya. Untuk tim, semoga makin solid agar target perusahaan bisa tetap tercapai. Untuk perusahaan, terima kasih telah memberikan apresiasi yang bagus dari segala aspek. Harapannya semoga Pe-Te Bolts bisa tetap berkembang dan bisa bersaing di segala kondisi ekonomi, sehingga perusahaan bisa terus menjamin kesejahteraan karyawan serta bermanfaat di lingkungan sekitar.
+
+[47] Asep Rojali (PPIC)
+Harapan dari Asep Rojali dari seksyen Pi-Pi-Ay-Si. Semoga acara seperti ini selalu tetap ada di tahun-tahun berikutnya untuk menjaga kekompakan semua pekerja, apalagi pulangnya bawa dorprais.
+
+[48] Kasnawi (HRGA-ACC)
+Harapan dari Kasnawi dari seksyen Ha-Er-Ge-A dan Ekaunting. Be-Zet-I sukses selalu.
+
+[49] Omo (HRGA-ACC)
+Harapan dari Omo dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga 2027 Bolts makin berkembang dan solid.
+
+[50] Gilang Permana (HRGA-ACC)
+Harapan dari Gilang Permana dari seksyen Ha-Er-Ge-A dan Ekaunting. Terima kasih atas kesempatan yang diberikan. Harapanku, perusahaan ini terus bersinar. Semoga langkah-langkah ke depannya semakin membawa pengaruh baik.
+
+[51] Muhammad Syahrul Hamdani (PPIC)
+Harapan dari Muhammad Syahrul Hamdani dari seksyen Pi-Pi-Ay-Si. Bisa menjadi lebih baik dari tahun sebelumnya.
+
+[52] Aji Satria (Produksi)
+Harapan dari Aji Satria dari seksyen Produksi. Semoga karyawan Bolts makin solid dan sejahtera.
+
+[53] Rahmat Hidayat (QC)
+Harapan dari Rahmat Hidayat dari seksyen Kyu-Si. Semoga Pe-Te Bolts semakin jaya, jaya, jaya, sejahtera semua karyawannya, dan barokah selamat dunia akhirat.
+
+[54] Arman Apandi (Produksi)
+Harapan dari Arman Apandi dari seksyen Produksi. Semoga pin piston En-Er tidak ada masalah lagi.
+
+[55] Azzam Nurramadhan (Produksi)
+Harapan dari Azzam Nurramadhan dari seksyen Produksi. Pengenalan antar seksyen lebih dekat lagi.
+
+[56] Moch Sofyan (HRGA-ACC)
+Harapan dari Moch Sofyan dari seksyen Ha-Er-Ge-A dan Ekaunting. Semoga Pe-Te Bolts Indonesia di tahun depan lebih maju lagi.
+
+[57] Ari Tri Laksono (PPIC)
+Harapan dari Ari Tri Laksono dari seksyen Pi-Pi-Ay-Si. Pertama, semoga bisa nonton Arsenal di final Yu-Si-El bareng istri, karena istri adalah pendukung Em-Yu yang sudah lama haus akan kemenangan. Kedua, semoga bisa menang Kyu-Si-Si tahun ini dan riword-nya umroh, bukan ke Jepang.
+
+[58] Mohammad Iqbal Saputra Turnip (QC)
+Harapan dari Mohammad Iqbal Saputra Turnip dari seksyen Kyu-Si. Harapan saya di tahun 2027 adalah menjadi pribadi yang lebih baik, disiplin, bertanggung jawab, dan terus meningkatkan kemampuan serta pengalaman kerja. Saya berharap dapat bekerja sama dengan tim secara solid, saling membantu, dan menjaga komunikasi yang baik agar target perusahaan dapat tercapai. Untuk Pe-Te Bolts Indonesia, semoga semakin maju, berkembang, sukses, meningkatkan kualitas produk, serta memberikan lingkungan kerja yang aman dan nyaman bagi seluruh karyawan. Semoga di tahun 2027 kita semua diberikan kesehatan, kelancaran, dan kesuksesan.
+
+[59] Muhammad Naufal Izzudin (Produksi)
+Harapan dari Muhammad Naufal Izzudin dari seksyen Produksi. Di tahun 2027, saya berharap bisa bertumbuh menjadi pribadi yang jauh lebih baik, lebih dewasa, dan lebih bijak dalam menyikapi setiap langkah maupun tantangan hidup. Saya ingin terus memperbaiki diri, menjaga konsistensi dalam berkarya, dan memberikan dampak yang nyata serta bermanfaat bagi orang-orang di sekitar saya, sekecil apa pun bentuk bantuannya. Untuk seksyen produksi, tempat di mana saya banyak belajar, bertumbuh, dan menimba ilmu selama masa magang ini, saya berharap di tahun 2027 nanti bisa terus menghasilkan produk-produk terbaik dengan kualitas yang selalu terjaga dan semakin unggul. Terakhir, untuk Pe-Te Bolts Indonesia, semoga di tahun 2027 nanti bisa terus melesat, semakin berkembang pesat, dan sukses menjadi salah satu pabrik manufaktur baut terbaik di Indonesia.
+
+[60] Firdaus (PPIC)
+Harapan dari Firdaus dari seksyen Pi-Pi-Ay-Si. Agar kompak selalu.
+
+[61] Farhiz Abdulloh (Produksi)
+Harapan dari Farhiz Abdulloh dari seksyen Produksi. Semoga Pe-Te Bolts semakin jaya, sukses, dan sejahtera.
+
+[62] Chonix Afain Krisna Rivai (QC)
+Harapan dari Chonix Afain Krisna Rivai dari seksyen Kyu-Si. Semoga masalah pin piston En-Er segera usai dan lancar prosesnya.
+
+[63] Tristan Messakh Supriyadi (PPIC)
+Harapan dari Tristan Messakh Supriyadi dari seksyen Pi-Pi-Ay-Si. Harapan untuk diri sendiri, semoga bisa magang di Pe-Te Bolts Indonesia.
+
+[64] Pajar Mubarok (QC)
+Harapan dari Pajar Mubarok dari seksyen Kyu-Si. Semoga 2027 bisa menjadi lebih baik lagi untuk Pe-Te Bolts Indonesia.
+
+[65] Abdul Azis (Produksi)
+Harapan dari Abdul Azis dari seksyen Produksi. Harapan saya di tahun 2027, semoga bisa terus berkembang, meningkatkan kemampuan dan kedisiplinan, serta mendapatkan kesempatan perpanjangan kontrak di Pe-Te Bolts Indonesia. Semoga perusahaan semakin maju dan sukses. Mohon maaf belum bisa hadir dalam acara kali ini, semoga di kesempatan berikutnya saya bisa ikut berpartisipasi.
+
+[66] Ghiyas Mufida Rasyid (Produksi)
+Harapan dari Ghiyas Mufida Rasyid dari seksyen Produksi. Semoga segala tantangan di tahun ini menjadi pelajaran berharga, dan di tahun depan Pe-Te Bolts Indonesia semakin maju dengan kualitas yang terjaga. Saya pribadi berharap dapat terus berkembang dan berkontribusi secara maksimal kepada tim dan Pe-Te Bolts Indonesia.
+
+[67] Shergie Muhamad Barjuan (QC)
+Harapan dari Shergie Muhamad Barjuan dari seksyen Kyu-Si. Terus berkembang, meningkatkan kompetensi, dan menjalani setiap proses dengan maksimal demi kesuksesan bersama tim dan Pe-Te Bolts Indonesia.
+
+[68] Muhamad Salman (Produksi)
+Harapan dari Muhamad Salman dari seksyen Produksi. Harapan saya untuk perusahaan, semoga bisa berinovasi lebih maju lagi, dan semoga apa yang menjadi masalah sekarang, baik dari produksi maupun di luar produksi, semoga cepat bisa teratasi.
+
+[69] Adriansyah Aditya Nugraha (Produksi)
+Harapan dari Adriansyah Aditya Nugraha dari seksyen Produksi. Harapan untuk saya, semoga di tahun 2027 ini memberikan banyak kesan positif, semua hal yang belum tercapai di tahun 2026 semoga tercapai di tahun 2027, dan semoga menjadi diri yang lebih baik, lebih bersemangat, dan lebih bekerja keras. Harapan untuk tim, semoga setiap perjuangan dan kerja keras berbuah keberhasilan, dan setiap tantangan membuat kita semakin solid. Harapan untuk Pe-Te Bolts Indonesia adalah semoga terus berkembang dan semakin jaya. Karena perusahaan yang hebat bukan hanya tentang seberapa besar pencapaiannya, tetapi juga seberapa besar dampak yang diberikan kepada setiap orang di dalamnya. Terima kasih Pe-Te Bolts Indonesia.
+
+[70] Rojikin (QC)
+Harapan dari Rojikin dari seksyen Kyu-Si. Menumbuhkan hal positif dimulai dari hal-hal kecil, serta peduli terhadap perbaikan diri sendiri, keluarga, lingkungan masyarakat, dan lingkungan kerja. Fokus, evaluasi, konsistensi. Tudei mas bi beter den yesterdei.
+
+[71] Jamaludin Akbar (Produksi)
+Harapan dari Jamaludin Akbar dari seksyen Produksi. Tim semakin kompak, kualitas terus terjaga, dan target terus tercapai.
+
+[72] Aditya Permana (PPIC)
+Harapan dari Aditya Permana dari seksyen Pi-Pi-Ay-Si. Untuk diri sendiri. memiliki Porsye sembilan sebelas warna merah di tahun 2031. Untuk tim. selalu menjadi teladan dan memberikan contoh yang baik dalam bekerja. Untuk Pe-Te Bolts Indonesia. menjadikan tahun 2027 sebagai tahun yang melampaui pencapaian tahun-tahun sebelumnya dalam hal sels, prodaktiviti, kapasiti, dan profitabiliti. mampu melewati setiap rintangan dengan mudah dan meraih keberhasilan yang gemilang. serta menjadikan Beter den Yesterdei sebagai budaya kerja yang terus hidup di perusahaan ini.
+
+[73] Anggi Koma Laksono (Produksi)
+Harapan dari Anggi Koma Laksono dari seksyen Produksi. Harapan saya tahun 2027 gaji saya naik, bonusan empat kali aja hehe, dan lemburan saya kencang.

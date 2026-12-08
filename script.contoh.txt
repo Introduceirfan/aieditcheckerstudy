@@ -1,0 +1,3 @@
+Selamat datang di channel ini.
+Hari ini kita akan belajar membuat narasi video otomatis menggunakan Edge TTS.
+Teks ini dibaca langsung dari file.
